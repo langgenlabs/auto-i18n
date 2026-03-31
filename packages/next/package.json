@@ -1,0 +1,78 @@
+{
+  "name": "@langgenlabs/auto-i18n-next",
+  "version": "0.1.0",
+  "description": "Automatic i18n translations for Next.js using LLMs",
+  "author": "langgenlabs",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/langgenlabs/auto-i18n.git",
+    "directory": "packages/next"
+  },
+  "homepage": "https://github.com/langgenlabs/auto-i18n#readme",
+  "bugs": {
+    "url": "https://github.com/langgenlabs/auto-i18n/issues"
+  },
+  "dependencies": {
+    "@langgenlabs/auto-i18n": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "next": "^15.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@google/generative-ai": "^0.21.0",
+    "next": ">=13.0.0",
+    "openai": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "openai": {
+      "optional": true
+    },
+    "@anthropic-ai/sdk": {
+      "optional": true
+    },
+    "@google/generative-ai": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "next",
+    "nextjs",
+    "i18n",
+    "translation",
+    "auto-i18n",
+    "auto-translate",
+    "next-intl",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "groq",
+    "ollama",
+    "llm",
+    "ai"
+  ]
+}

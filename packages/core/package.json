@@ -1,0 +1,77 @@
+{
+  "name": "@langgenlabs/auto-i18n",
+  "version": "0.1.0",
+  "description": "Core translation engine for auto-i18n ecosystem",
+  "author": "langgenlabs",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./presets": {
+      "types": "./dist/presets.d.ts",
+      "import": "./dist/presets.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "vitest run",
+    "test:watch": "vitest watch"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/langgenlabs/auto-i18n.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/langgenlabs/auto-i18n#readme",
+  "bugs": {
+    "url": "https://github.com/langgenlabs/auto-i18n/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.0.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@google/generative-ai": "^0.21.0",
+    "openai": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "openai": {
+      "optional": true
+    },
+    "@anthropic-ai/sdk": {
+      "optional": true
+    },
+    "@google/generative-ai": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "auto-i18n",
+    "auto-translate",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "groq",
+    "ollama",
+    "llm",
+    "ai"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "@langgenlabs/auto-i18n-cli",
+  "version": "0.1.0",
+  "description": "CLI for automatic i18n translations using LLMs",
+  "author": "langgenlabs",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "auto-i18n": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/langgenlabs/auto-i18n.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/langgenlabs/auto-i18n#readme",
+  "bugs": {
+    "url": "https://github.com/langgenlabs/auto-i18n/issues"
+  },
+  "dependencies": {
+    "@langgenlabs/auto-i18n": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "openai": "^4.0.0",
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@google/generative-ai": "^0.21.0"
+  },
+  "peerDependenciesMeta": {
+    "openai": {
+      "optional": true
+    },
+    "@anthropic-ai/sdk": {
+      "optional": true
+    },
+    "@google/generative-ai": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "auto-i18n",
+    "auto-translate",
+    "cli",
+    "openai",
+    "anthropic",
+    "gemini",
+    "groq",
+    "ollama",
+    "llm"
+  ]
+}
