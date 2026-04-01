@@ -5,6 +5,14 @@
   "author": "langgenlabs",
   "license": "MIT",
   "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/config.d.ts",
+      "import": "./dist/config.js"
+    }
+  },
+  "main": "./dist/config.js",
+  "types": "./dist/config.d.ts",
   "bin": {
     "auto-i18n": "./dist/index.js"
   },
