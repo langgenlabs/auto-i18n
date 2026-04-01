@@ -60,7 +60,7 @@ The main flow is: **scan source → diff against existing translations → batch
 ### Type Patterns
 
 - `Result<T, E>` type used for success/failure returns: `{ success: true; data: T } | { success: false; error: E }`
-- Provider config resolved from explicit config + env vars (prefix: `AUTO_I18N_` for CLI, `NUXT_AUTO_I18N_` for Nuxt)
+- Provider config resolved from explicit config + env vars (prefix: `AUTO_I18N_` for all packages)
 - LLM provider SDKs (`openai`, `@anthropic-ai/sdk`, `@google/generative-ai`) are **optional peer dependencies**
 
 ### TypeScript
