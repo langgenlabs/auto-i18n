@@ -39,12 +39,13 @@
   },
   "devDependencies": {
     "@nuxt/module-builder": "^1.0.0",
+    "@nuxt/schema": "^4.4.2",
     "typescript": "^5.7.0"
   },
   "peerDependencies": {
-    "openai": "^4.0.0",
     "@anthropic-ai/sdk": "^0.30.0",
-    "@google/generative-ai": "^0.21.0"
+    "@google/generative-ai": "^0.21.0",
+    "openai": "^4.0.0"
   },
   "peerDependenciesMeta": {
     "openai": {
