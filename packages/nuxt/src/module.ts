@@ -1,6 +1,6 @@
 import type { AutoTranslateConfig, LocaleConfig, ProviderConfig, ProviderName } from '@langgenlabs/auto-i18n'
 import { presets, translate } from '@langgenlabs/auto-i18n'
-import { createResolver, defineNuxtModule } from '@nuxt/kit'
+import { type NuxtModule, createResolver, defineNuxtModule } from '@nuxt/kit'
 
 export interface NuxtAutoTranslateOptions {
   /** Enable/disable auto-translate */
@@ -43,7 +43,7 @@ export type { NuxtAutoTranslateOptions as ModuleOptions }
 
 let isRunning = false
 
-export default defineNuxtModule<NuxtAutoTranslateOptions>({
+const module: NuxtModule<NuxtAutoTranslateOptions> = defineNuxtModule<NuxtAutoTranslateOptions>({
   meta: {
     name: '@langgenlabs/auto-i18n-nuxt',
     configKey: 'autoI18n',
@@ -120,7 +120,7 @@ export default defineNuxtModule<NuxtAutoTranslateOptions>({
     const _resolver = createResolver(import.meta.url)
 
     // Resolve provider config from options + env vars
-    const envPrefix = 'NUXT_AUTO_I18N_'
+    const envPrefix = 'AUTO_I18N_'
     const providerConfigs: Record<string, ProviderConfig> = {
       openai: {
         apiKey: options.openai?.apiKey || process.env[`${envPrefix}OPENAI_KEY`],
@@ -197,3 +197,5 @@ export default defineNuxtModule<NuxtAutoTranslateOptions>({
     })
   },
 })
+
+export default module
