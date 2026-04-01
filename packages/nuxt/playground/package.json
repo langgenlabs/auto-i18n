@@ -1,0 +1,15 @@
+{
+  "name": "playground-nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@langgenlabs/auto-i18n-nuxt": "link:..",
+    "@nuxtjs/i18n": "^9.0.0",
+    "nuxt": "^3.17.0"
+  }
+}
